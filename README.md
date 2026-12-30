@@ -6,7 +6,7 @@ Made for the Retroid Pocket 6 with Android 13, started with its "Run script as R
 
 ## Install
 
-1. Download the newest `.apk` from [Releases](../../releases/latest) and open it on the Android device.
+1. Download [second-screen-v3.8.apk](second-screen-v3.8.apk) and open it on the Android device.
 2. Open Second Screen, start it, and follow the steps to save and run the start script.
 3. Scan the code with the iPhone.
 
