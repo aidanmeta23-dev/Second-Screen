@@ -9,7 +9,7 @@ Turns an iPhone into a second screen for an Android handheld, phone or tablet. T
 
 ## Install
 
-1. Download [second-screen-v4.0.apk](second-screen-v4.0.apk) on the Android device and open it. It needs a 64-bit device with Android 10 or newer.
+1. Download [second-screen-v4.1.apk](second-screen-v4.1.apk) on the Android device and open it. It needs a 64-bit device with Android 10 or newer.
 2. Open Second Screen, press Start, and start its helper in one of the ways below.
 3. Scan the code with the iPhone's camera.
 
