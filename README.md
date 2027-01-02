@@ -6,13 +6,14 @@ Turns an iPhone, or another Android device, into a second screen for an Android 
 - Its own home screen, app list and switcher, with your wallpaper
 - Works as a real second display for dual-screen apps such as Cocoon
 - Touch, back, home and swapping screens from the iPhone
+- Start and stop it from Android's quick settings
 - Goes to sleep 10 seconds after the Android device's screen turns off, and carries on when it's back on
 
 ## Install
 
-1. Download [second-screen-v4.8.apk](second-screen-v4.8.apk) on the Android device and open it. It needs a 64-bit device with Android 10 or newer.
+1. Download [second-screen-v5.0.apk](second-screen-v5.0.apk) on the Android device and open it. It needs a 64-bit device with Android 10 or newer.
 2. Open Second Screen, press Start, and start its helper in one of the ways below.
-3. Scan the code with the iPhone's camera.
+3. Scan the code with the other device's camera.
 
 New versions show up in the app by themselves. Press **Update now** to install one.
 
